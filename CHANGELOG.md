@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-13
+
+Comu Importer is now stable. Version 1.0.0 brings one fix; nothing else changes in use.
+
+### Fixed
+
+- **Audio missing after an API key problem during an import.** When your Comu API key was refused while the plugin fetched a recording's audio, the note was saved without its audio, and no later sync or import brought the audio in. The note is now marked for update: after you fix the API key, automatic sync imports it again with its audio, and the import window lists it as an update.
+
+### Changed
+
+- Uses version 0.3.3 of the shared recording importer library.
+
 ## [0.1.2] - 2026-11-13
 
 ### Changed
